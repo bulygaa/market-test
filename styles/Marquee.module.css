@@ -1,0 +1,32 @@
+.anim {
+    position: absolute;
+    will-change: transform;
+    animation: marquee 15s linear infinite ;
+}
+
+.anim:hover {
+    animation-play-state: paused;
+    
+}
+
+.marquee {
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.track {
+    display: flex;
+    width: max-content;
+    animation: marquee 25s linear infinite;
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
